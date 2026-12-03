@@ -1,0 +1,15 @@
+
+/node_modules
+/.idea
+/dist
+/server/asset/*
+/server/data/reports/*
+/server/uploads/*
+ecosystem.config.js
+web.config
+key.pem
+server.crt
+/server/asset
+/server/data/reporte/*
+*.DS_Store
+*.zip

@@ -1,0 +1,168 @@
+body  {margin:auto;}
+#manu              {width:1350px;height:30px;font-size:10px;font-weight:bold;text-align:center;color:#605656;font-family:Verdana}
+#manu span:hover{opacity:1.1;color:#5c5d61 !important;}
+#manu1 span {border:1px groove;width:118px;height:28px;top:0px;border-radius:0px;left:0px;float:left;line-height:28px;}
+#manu2 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
+#manu3 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
+#manu4 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
+#manu5 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
+/*Cuerpo de la aplicacion*/
+#cuerpo textarea      { position:absolute;}
+#cuerpo img           { position:absolute;}
+#cuerpo input         { position:absolute;}
+input[type = button]   {border-radius:10%;padding:3px;text-align:center; font-style:normal; text-decoration:none;display:inline-block;cursor:pointer;}
+#cuerpo span          { position:absolute;border:none}
+#xtabxx input         { position:absolute;}
+/* Clases que eran estilos en ATP */
+.BN { font-size:8px;font-family:Verdana;background-color:rgb(255,255,255);color:rgb(0,0,0);border:1px groove;}
+.B1 { font-size:8px;font-family:Verdana;background-color:rgb(231,231,231);color:rgb(0,0,0);}
+/*Clase de los tamaños de la letra*/
+.T5 { font-size:5px;}
+.T6 { font-size:6px;}
+.T7 { font-size:7px;}
+.T8 { font-size:8px;}
+.T9 { font-size:9px;}
+.TA { font-size:10px;}
+.TB { font-size:11px;}
+.TC { font-size:12px;}
+.TD { font-size:13px;}
+.TE { font-size:14px;}
+.TF { font-size:15px;}
+.TG { font-size:16px;}
+.TH { font-size:17px;}
+.TI { font-size:18px;}
+.TJ { font-size:19px;}
+.TK { font-size:20px;}
+.TL { font-size:21px;}
+.TM { font-size:22px;}
+.TN { font-size:23px;}
+.TO { font-size:24px;}
+.TP { font-size:25px;}
+.TQ { font-size:26px;}
+.TR { font-size:27px;}
+.TS { font-size:28px;}
+.TT { font-size:29px;}
+.TU { font-size:30px;}
+.TW { font-size:32px;}
+.TX { font-size:33px;}
+.TY { font-size:34px;}
+.TZ { font-size:35px;}
+/* Clase del Panel de confirmacion */
+.pfok { position:absolute; top:60px; left:  60px; width: 50px; height: 20px; background-color:#b7b2b2; border:1px; border-radius:9px !important;}
+.pfno { position:absolute; top:60px; left: 190px; width: 50px; height: 20px;background-color:#b7b2b2; border:1px; border-radius:9px !important; padding:1px;}
+.pfhe { position:absolute; top:20px; left: 40px; font-family:verdana; font-size:13px; }
+.pfco { position:absolute; top:200px; left:450px; width: 300px; height:120px;    z-index: 110; border:solid 2px;border-color:#999; background-color:#e7efed; background:linear-gradient(#c2d2d4,#eef5f5); }
+/* clase normal de los titulos */
+.fl { font-size: 10px; color:rgb(250,250,250); background-color:                rgb(0,170,235);}
+/*  clase para editar el spool */
+.sb { font-size: 8px;  font-weight: bolder; background-color: #4cd42f; padding: 0px;}
+.sc { font-size: 8px;  font-weight: bolder; background-color: #d42f4f; padding: 0px;}
+/* botones de cada columna, normales y fijos */
+.sk { font-size: 8px;  font-family: "Courier New"; font-weight:bolder;          background-color:#e3f231; padding:0px; border:0px;}
+.sl { font-size: 8px;  font-family: arial; font-weight:bolder; color: #ffffff; background-color:#00aaeb; padding:0px; border:0px;}
+/* linea donde esta lo que busco y campo que encontre */
+.sf { font-size: 9px; font-weight: bolder; background-color:rgb(229,22,3);color:rgb(233,233,233);}
+.sg { font-size: 9px;  font-weight: bolder; background-color: rgb(6, 62, 83);   color:rgb(233,233,233);}
+/* lineas del spool, intercaladas, titulos y lineas en grupos de 3x3 */
+.st { font-weight: bolder; background-color: #00aaeb; color: #fcfcfc; font-family: arial; }
+.su { font-weight: bolder; background-color: #cee5c0;font-size: 10px !important ; font-family: arial; }
+.sv { font-weight: bolder; background-color: #f0ffff; font-size: 10px !important; font-family: arial; }
+.sw { font-weight: bolder; background-color: #c4efff; font-size: 10px !important; font-family: arial; }
+.sa { background-color: #101010; color: #f0f0f0; }
+/* Clases Especiales */
+.ad { text-align:right; }
+.ac { text-align:center;}
+.aj { text-align:justify;}
+.ai { text-align:left;  }
+.hv { cursor:pointer !important; }
+.hv1 { text-decoration:none !important;cursor:pointer !important; }
+.hl { cursor:pointer !important; text-decoration:underline; }
+.hv:hover { font-size:11px; text-decoration:underline; color:blue !important; font-weight: bold; }
+.hv1:hover {opacity:0.5; background:Yellow  !important; }
+.hl:hover {font-size:13px; font-weight: bold;}
+.o0 { opacity:0; }
+.IT { font-style:italic;}                        /* Italic */
+.mn { font-family:Arial Black;font-size:12px;font-style:italic;color:rgb(23,36,93);}
+.BA { border:none !important;width:7%;height:5% !important;border-radius:10em !important;padding:1em;outline:none;color:white;text-transform:uppercase;font-weight:900;letter-spacing:0.2em;position:relative;z-index:1;cursor:pointer;background:linear-gradient(175deg,#14B537,#3fAf6c,#0c591d);text-shadow:3px 3px 10px rgba(0, 0, 0, 0.45); }
+.BP { border:none !important;border-radius:9px !important;padding:7px 10px;background:#0b5394;background:linear-gradient(#6fa8dc, #0b5394 50%, #6fa8dc);color:#ffffff;font:normal bold 12px/1 "Open Sans", sans-serif; }
+.BP:hover {opacity:1.1; background:#00aaeb !important; }
+.pd { border:none !important;width:7%;height:5% !important;border-radius:10em   !important;padding:1em;outline:none;color:white;text-transform:uppercase;font-weight:900;letter-spacing:0.2em;position:relative;z-index:1;cursor:pointer;background:linear-gradient(175deg,#14B537,#3fAf6c,#0c591d);text-shadow:3px 3px 10px rgba(0, 0, 0, 0.45); }
+.NE { font-weight:bold}                         /* Negrita*/
+.SB { text-decoration: underline; }             /* Subrayado */
+.mr { font-size: 16px !important; background-color: #FFFFFF !important; color: #A20000 !important; text-shadow: 0px 2px #7bffff !important; }  /* clase de menerro CON error */
+.ib { display:inline-block;}
+.VN { font-family:Verdana;font-weight:bold;}  /* Verdana Negrita*/
+.TV { font-family:Verdana}                      /* Verdana*/
+.vh { visibility:hidden;}
+.tz { position:absolute; background-color:rgba(230,175,34,0.25);}
+.ep { font-family:arial;font-size:10px;border:none !important;text-align:left;}
+/*CSS de el logo del banco */
+#img1      { position:absolute; border:none; top:1px; bottom:10px; left:20px; right:20px; }
+/* fondo de campos*/
+.F1 {background:rgb(251,254,211);}      /*Amarillo claro*/
+.F2 {background:rgb( 72, 84,225);}      /*Azul */
+.F3 {background:rgb(  0,170,235);}      /*Azul UbiiPagos*/
+.F4 {background:rgb(255,255,255);}      /*Blanco*/
+.F5 {background:rgb(225,225,225);}      /*Gris claro*/
+.F6 {background: #c4efff;}              /*Verde Agua*/
+.F7 {background:rgb(255,100, 76);}      /*Rojo Mediano*/
+.F8 {background:rgb(255,148, 32);}      /* Naranja claro*/
+.F9 {background:rgb(237,188,188);}      /* gris azuloso*/
+.FA {background:rgb(208,19,105);}      /*Fuscia*/
+/*Colores de las letras*/
+.L1 {color:rgb(58,96,252);}              /*Azul Oscuro*/
+.L2 {color:rgb(255,255,255);}            /*Blanco*/
+.L3 {color:rgb(0,0,0);}                  /*Negro*/
+.L4 {color:rgb(255,100,76);}             /*Rojo Mediano*/
+/* definiciones para lineas alternadas del subfile */
+.o1 { background-color:#f0ffff}
+.o2 { background-color:#c4efff;}
+.o3 { background-color:#84a2ad;}
+.o4 { background-color:#84b2c3;}
+.o5 { background-color:#ddfffa; z-index:1;}
+.zi { z-index:1;}                          /* Elimina el estilo z-index */
+.br { border: solid 1px;}                  /* Incluye un borde al caMPO */
+/*CSS DE EL LOGIN*/
+.login-header {margin-top:8%;margin-bottom:0;background:#28d;padding:28px;padding-top:17px;font-size:1.4em;font-weight:normal;text-align:center;text-transform:uppercase;font-family:sans-serif;color:#fff;border-top-left-radius:20px;border-top-right-radius:20px; margin-left:34%; margin-right:35%;}
+.login-container {background:#ebebeb;padding:45px;border-bottom-left-radius:20px !important;border-bottom-right-radius:20px !important; margin-left:34%; margin-right:35%;margin-top:0%}
+.login input {box-sizing:border-box;display:block;width:25%;border-width:1px !important;border-style:solid !important;padding:10px;outline:0;font-family:Verdana, serif; font-size:0.95em;border-color:rgba(17, 184, 247, 0.30)  !important;}
+.login input[type=submit]  {background:#28d;border-color:transparent !important;color:#fff;cursor:pointer;font-family:sans-serif;}
+/* pequeño elemento emergente para aclarar algo o informar algo, temporalmente */
+#pov {position:absolute; visibility:hidden;background-color:rgb(195, 37, 37);color:#e0cfcf;padding:8px 0;z-index:4;height:70px;width:100px;margin-left:-5px;border-radius:6px; border-width:1px 4px 4px 1px; border-style:solid; border-color:#fff #555 #555 #fff;text-align:center; font-family:Arial;font-size:xx-small;}
+/* TABLAS DE AYUDA para campos que deben ser validados contra RT */
+/* division para mostrar los elementos individuales de tabla */
+/* clase de los elementos individuales de tabla */
+.ot {font-family:verdana;font-size:12px;color:rgb(255, 255, 255);background-color:rgb(0,61,128);border:1px inset rgb(132,136,136);border-radius:0px;}
+.foco {font-family:verdana;color:#0a0a0a;background-color:#0075f6;}
+/* indicador de que el campo tiene tabla asociada, cuadrito con el > */
+.bt {padding:0;border:0px solid !important;border-color:rgb(120,120,120);margin:0;background-color:#decfcf00 !important;font-size:14px;font-weight:bold;border-radius:0px;}
+/*Loader spinner*/
+.loader{color:#fff;position:fixed;box-sizing:border-box;left:-9999px;top:-9999px;width:0;height:0;overflow:hidden;z-index:999999}
+.loader:after,.loader:before     { box-sizing:border-box;display:none}
+.loader.is-active                { background-color:transparent;width:100%;height:100%;left:0;top:0}
+.loader.is-active:after,.loader.is-active:before{display:block}@keyframes rotation{0%     {transform:rotate(0)}to{transform:rotate(359deg)}}@keyframes blink{0%{opacity:.1}to{opacity:.3}}
+.loader-double:after,.loader-double:before{content:"";position:fixed;border-radius:50%;border:8px solid;animation:rotation 1s linear infinite}
+.loader-double:after{width:48px;height:48px;border-color:#fff;border-left-color:transparent;top:calc(50% - 24px);left:calc(50% - 24px)}
+.loader-double:before{width:64px;height:64px;border-color:#00aaeb;border-right-color:transparent;animation-duration:2s;top:calc(50% - 32px);left:calc(50% - 32px)}
+/*  VIDEO  */
+.popuptext {display:block;width:100%;margin:0 auto;background-color:#555;color:#fff;text-align:center;border-radius:6px;padding:8px 0;z-index:1;bottom:125%;   left:50%;}
+.modalDialog {position:fixed;font-family:Arial, Helvetica, sans-serif;top:0;right:0;bottom:0;left:0;background:rgba(0, 0, 0, 0.8);z-index:99999;opacity:0;-webkit-transition:opacity 400ms ease-in;-moz-transition:opacity 400ms ease-in;transition:opacity 400ms ease-in;pointer-events:none;}
+.modalDialog:target {opacity:1; pointer-events:auto; }
+.modalDialog > div {width:600px;position:relative;margin:10% auto;padding:5px 20px 13px 20px;border-radius:10px;background:#fff;background:-moz-linear-gradient(#fff, #999);background:-webkit-linear-gradient(#fff, #999);background:-o-linear-gradient(#fff, #999);background:linear-gradient(#fff, #999);}
+.close {background:#606061;color:#FFFFFF;line-height:25px;position:absolute;right:-12px;text-align:center;top:-10px;width:24px;text-decoration:none;font-weight:bold;-webkit-border-radius:12px;-moz-border-radius:12px;border-radius:12px;-moz-box-shadow:1px 1px 3px #000;-webkit-box-shadow:1px 1px 3px #000;box-shadow:1px 1px 3px #000;}
+.close:hover { background:#00d9ff;}
+/* Marca de agua Chrome */
+.aviso1 {margin: 5px;  float: left; width: 10%; top: 89%;}
+.VG { border:none !important;border-radius:9px !important;padding:1px 1px;background:#0b5394;background:linear-gradient(#6fa8dc, #0b5394 50%, #6fa8dc);color:#ffffff;font:normal bold 20px/1 "Open Sans", sans-serif; }
+.VG:hover {opacity:1.1; background:#00aaeb !important; }
+/* Anuncios */
+.spot{ -webkit-transform: rotate(336deg); font-size: 64px; position: absolute;  right: 271px; color: rgb(241, 18, 18); top: 229px; z-index: -1; opacity: 40%; }
+/*Idiomas del sife*/
+.Idiomas { position: relative; display: inline-block; }
+.dropbtn { background-color: #28d !important; color: white; padding: 5px; font-size: 16px; border: none; font-family: sans-serif; top: 210px !important; left: 59%; position: relative; border-radius: 10%; }
+.dropdown-content { display: none; position: absolute; background-color: #f1f1f1; min-width: 66px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1;    position: fixed; top: 264px; left:59%; font-family: sans-serif; font-size: small; }
+.dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; }
+.dropdown-content a:hover {background-color: #ddd;}
+.dropdown:hover .dropdown-content {display: block;}
+.dropdown:hover .dropbtn {background-color: #3e8e41;}
+.hv99 { text-decoration:solid; cursor:pointer !important;}

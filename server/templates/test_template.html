@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNC - Base Única de Clientes</title>
+    <style>
+        /* Reset y configuración base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Optimización para impresión PDF */
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            line-height: 1.2;
+            color: #000;
+            background: #fff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 210mm; /* A4 width */
+            margin: 0 auto;
+        }
+
+        /* Header principal */
+        .header {
+            width: 100%;
+            border: 2px solid #000;
+            background: #fff;
+        }
+
+        .header-top {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #000;
+        }
+
+        .logo-container {
+            flex: 0 0 140px;
+            margin-right: 20px;
+        }
+
+        .logo {
+            width: 140px;
+            height: auto;
+            max-height: 27px;
+            object-fit: contain;
+        }
+
+        .title-container {
+            flex: 1;
+            text-align: center;
+        }
+
+        .main-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 3px;
+            letter-spacing: 3px;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            font-weight: normal;
+        }
+
+        .client-info {
+            display: flex;
+            background-color: #f5f5f5;
+            border-bottom: 1px solid #000;
+        }
+
+        .info-field {
+            padding: 8px 12px;
+            border-right: 1px solid #000;
+            text-align: center;
+            flex: 1;
+        }
+
+        .info-field:last-child {
+            border-right: none;
+        }
+
+        .field-label {
+            font-size: 10px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .field-value {
+            font-size: 11px;
+            font-weight: normal;
+            min-height: 20px;
+            padding: 3px;
+            border-bottom: 1px solid #333;
+            display: block;
+        }
+
+        /* Información adicional */
+        .additional-info {
+            display: flex;
+            background-color: #f0f0f0;
+        }
+
+        .info-section {
+            padding: 8px 12px;
+            border-right: 1px solid #000;
+            flex: 1;
+        }
+
+        .info-section:last-child {
+            border-right: none;
+        }
+
+        .info-section.wide {
+            flex: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Principal -->
+        <div class="header">
+            <!-- Logo y Título -->
+            <div class="header-top">
+                <div class="logo-container">
+                    <img src="https://i.postimg.cc/pVKgCK9C/banco-nacional-de-credito-seeklogo.png" 
+                         alt="Banco Nacional de Crédito" 
+                         class="logo">
+                </div>
+                <div class="title-container">
+                    <div class="main-title">BASE ÚNICA DE CLIENTES</div>
+                    <div class="subtitle">(PERSONA JURÍDICA)</div>
+                </div>
+            </div>
+            
+            <!-- Información del Cliente -->
+            <div class="client-info">
+                <div class="info-field">
+                    <span class="field-label">FECHA</span>
+                    <span class="field-value">{{fecha}}</span>
+                </div>
+                <div class="info-field">
+                    <span class="field-label">COD. CLIENTE</span>
+                    <span class="field-value">{{cliente_id}}</span>
+                </div>
+            </div>
+
+            <!-- Información Adicional -->
+            <div class="additional-info">
+                <div class="info-section wide">
+                    <span class="field-label">RAZÓN SOCIAL</span>
+                    <span class="field-value">{{razon_social}}</span>
+                </div>
+                <div class="info-section wide">
+                    <span class="field-label">DIRECCIÓN</span>
+                    <span class="field-value">{{direccion}}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

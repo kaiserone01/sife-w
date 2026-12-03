@@ -1,0 +1,2645 @@
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}
+Error: ENOENT: no such file or directory, watch './server/data/reporte'
+    at FSWatcher.<computed> (node:internal/fs/watchers:254:19)
+    at Object.watch (node:fs:2549:36)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\socket\socket-io.js:31:4)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at Hook._require.Module.require (C:\Users\Administrador\AppData\Local\nvm\v22.19.0\node_modules\pm2\node_modules\require-in-the-middle\index.js:101:39)
+    at require (node:internal/modules/helpers:147:16)
+    at Object.<anonymous> (C:\Sife-2025\sifeweb\server\server.js:49:1)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: './server/data/reporte',
+  filename: './server/data/reporte'
+}

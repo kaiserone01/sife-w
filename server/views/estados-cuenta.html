@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estados de cuenta</title>
+<style>
+  body{font-family:system-ui,"Segoe UI",Arial,sans-serif;background:#f3f5f9;margin:0;color:#1d2433}
+  main{max-width:640px;margin:32px auto;padding:0 16px}
+  .card{background:#fff;border-radius:10px;padding:22px 24px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+  h1{font-size:20px;margin:0 0 4px}
+  p.sub{margin:0 0 6px;color:#5b6577;font-size:13px}
+  label{display:block;font-size:13px;font-weight:600;margin:16px 0 4px}
+  select,input[type=month],input[type=file]{width:100%;padding:8px;border:1px solid #c7cdd9;border-radius:6px;font-size:14px;box-sizing:border-box;background:#fff}
+  .row{display:flex;gap:12px}.row>div{flex:1}
+  #imprimir{margin-top:22px;width:100%;padding:13px;border:0;border-radius:8px;background:#1f4fa3;color:#fff;font-size:16px;font-weight:600;cursor:pointer}
+  #imprimir:disabled{background:#9aa7c0;cursor:not-allowed}
+  #resumen{margin-top:14px;font-size:13px;background:#eef2fa;border-radius:6px;padding:10px 12px;display:none;line-height:1.55}
+  #msg{margin-top:12px;font-size:13px;min-height:18px}
+  .err{color:#b3261e}.ok{color:#1b6b34}
+  .o{text-align:center;color:#8a93a6;font-size:12px;margin:10px 0 0}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Estados de cuenta</h1>
+    <p class="sub">Modo sin conexión al AS400: usa un archivo de ráfaga guardado en el servidor o uno que subas desde tu equipo.</p>
+
+    <label for="archivo">Archivo del servidor</label>
+    <select id="archivo"><option value="">— elegir archivo —</option></select>
+    <p class="o">o</p>
+    <label for="subir" style="margin-top:4px">Subir archivo .txt de la ráfaga</label>
+    <input type="file" id="subir" accept=".txt,.TXT,text/plain">
+
+    <div id="resumen"></div>
+
+    <div class="row">
+      <div>
+        <label for="rango">Movimientos a imprimir</label>
+        <select id="rango">
+          <option value="10">Últimos 10</option>
+          <option value="20">Últimos 20</option>
+          <option value="30">Últimos 30</option>
+          <option value="mes">Un mes específico</option>
+          <option value="todos">Todos</option>
+        </select>
+      </div>
+      <div>
+        <label for="formato">Formato</label>
+        <select id="formato">
+          <option value="pdf">PDF</option>
+          <option value="xlsx">Excel</option>
+          <option value="csv">CSV</option>
+        </select>
+      </div>
+    </div>
+    <div id="mesWrap" style="display:none">
+      <label for="mes">Mes</label>
+      <input type="month" id="mes">
+    </div>
+
+    <button id="imprimir" type="button" disabled>Imprimir estados de cuenta</button>
+    <div id="msg"></div>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let rafaga = null;   // texto subido desde el equipo
+let archivo = '';    // archivo elegido del servidor
+
+function msg(t, cls) { const m = $('msg'); m.textContent = t || ''; m.className = cls || ''; }
+function fuente() { return rafaga ? { RAFAGA: rafaga } : (archivo ? { ARCHIVO: archivo } : null); }
+function habilitar() { $('imprimir').disabled = !fuente(); }
+
+async function cargarArchivos() {
+  try {
+    const r = await fetch('/estado-cuenta/archivos');
+    const lista = r.ok ? await r.json() : [];
+    lista.forEach((n) => { const o = document.createElement('option'); o.value = n; o.textContent = n; $('archivo').appendChild(o); });
+  } catch (e) { /* sin lista */ }
+}
+
+async function resumir() {
+  const f = fuente(); const box = $('resumen');
+  if (!f) { box.style.display = 'none'; return; }
+  try {
+    const r = await fetch('/estado-cuenta', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...f, formato: 'json' }) });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || ('Error HTTP ' + r.status));
+    const l = d.resumen || [];
+    box.innerHTML = '<b>' + esc(l[0]) + '</b>' + l.slice(1).map((x) => '<br>' + esc(x)).join('') +
+      (d.validacion && d.validacion.ok !== null && d.validacion.ok !== undefined
+        ? '<br>Totales ' + (d.validacion.ok ? '<span class="ok">verificados ✓</span>' : '<span class="err">no cuadran con el registro T</span>') : '') +
+      (d.advertencias && d.advertencias.length ? '<br><span class="err">' + d.advertencias.map(esc).join('<br>') + '</span>' : '');
+    box.style.display = 'block'; msg('');
+  } catch (err) { box.style.display = 'none'; msg('No se pudo leer la ráfaga: ' + err.message, 'err'); }
+}
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
+$('archivo').onchange = () => { archivo = $('archivo').value; rafaga = null; $('subir').value = ''; habilitar(); resumir(); };
+$('subir').onchange = async () => {
+  const file = $('subir').files[0]; if (!file) return;
+  const buf = await file.arrayBuffer();
+  try { rafaga = new TextDecoder('utf-8', { fatal: true }).decode(buf); }
+  catch (e) { rafaga = new TextDecoder('windows-1252').decode(buf); }   // archivo en latin1 (AS400)
+  archivo = ''; $('archivo').value = ''; habilitar(); resumir();
+};
+$('rango').onchange = () => { $('mesWrap').style.display = $('rango').value === 'mes' ? 'block' : 'none'; };
+
+$('imprimir').onclick = async () => {
+  const f = fuente(); if (!f) return;
+  const formato = $('formato').value;
+  const body = { ...f, formato };
+  if ($('rango').value === 'mes') {
+    body.mes = $('mes').value;
+    if (!body.mes) { msg('Seleccione el mes', 'err'); return; }
+  } else if ($('rango').value !== 'todos') body.ultimos = Number($('rango').value);
+
+  const ventana = formato === 'pdf' ? window.open('', '_blank') : null;   // se abre en el clic para que no lo bloquee el navegador
+  $('imprimir').disabled = true; msg('Generando…');
+  try {
+    const resp = await fetch('/estado-cuenta', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    if (!resp.ok) {
+      let m = 'Error HTTP ' + resp.status;
+      try { m = (await resp.json()).error || m; } catch (e) {}
+      throw new Error(m);
+    }
+    const blob = await resp.blob();
+    const url = URL.createObjectURL(blob);
+    if (ventana) ventana.location.href = url;
+    else {
+      const cd = resp.headers.get('Content-Disposition') || '';
+      const m = /filename="([^"]+)"/.exec(cd);
+      const a = document.createElement('a');
+      a.href = url; a.download = m ? m[1] : 'estado_cuenta.' + formato;
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+    msg('Listo.', 'ok');
+  } catch (err) {
+    if (ventana) ventana.close();
+    msg('Error: ' + err.message, 'err');
+  }
+  habilitar();
+};
+
+cargarArchivos();
+</script>
+</body>
+</html>

@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BNC - Base Única de Clientes</title>
+    <style>
+        /* Reset y configuración base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Optimización para impresión PDF */
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            line-height: 1.2;
+            color: #000;
+            background: #fff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 210mm; /* A4 width */
+            margin: 0 auto;
+        }
+
+        /* Header principal */
+        .header {
+            width: 100%;
+            border: 2px solid #000;
+            background: #fff;
+        }
+
+        .header-top {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #000;
+        }
+
+        .logo-container {
+            flex: 0 0 140px;
+            margin-right: 20px;
+        }
+
+        .logo {
+            width: 140px;
+            height: auto;
+            max-height: 27px;
+            object-fit: contain;
+        }
+
+        .title-container {
+            flex: 1;
+            text-align: center;
+        }
+
+        .main-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 3px;
+            letter-spacing: 3px;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            font-weight: normal;
+        }
+
+        .client-info {
+            display: flex;
+            background-color: #f5f5f5;
+            border-bottom: 1px solid #000;
+        }
+
+        .info-field {
+            padding: 8px 12px;
+            border-right: 1px solid #000;
+            text-align: center;
+            flex: 1;
+        }
+
+        .info-field:last-child {
+            border-right: none;
+        }
+
+        .field-label {
+            font-size: 10px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .field-value {
+            font-size: 11px;
+            font-weight: normal;
+            min-height: 20px;
+            padding: 3px;
+            border-bottom: 1px solid #333;
+            display: block;
+        }
+
+        /* Información adicional */
+        .additional-info {
+            display: flex;
+            background-color: #f0f0f0;
+        }
+
+        .info-section {
+            padding: 8px 12px;
+            border-right: 1px solid #000;
+            flex: 1;
+        }
+
+        .info-section:last-child {
+            border-right: none;
+        }
+
+        .info-section.wide {
+            flex: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Principal -->
+        <div class="header">
+<<<<<<< HEAD
+            <!-- Logo y Título -->
+            <div class="header-top">
+                <div class="logo-container">
+                    <img src="https://i.postimg.cc/pVKgCK9C/banco-nacional-de-credito-seeklogo.png" 
+                         alt="Banco Nacional de Crédito" 
+                         class="logo">
+                </div>
+                <div class="title-container">
+                    <div class="main-title">CERTIFICADO DE DEPÓSITO</div>
+                    <!-- <div class="subtitle">(PERSONA JURÍDICA)</div> -->
+                </div>
+            </div>
+            
+            <!-- Información del Cliente -->
+            <div class="client-info">
+                <div class="info-field">
+                    <span class="field-label">FECHA</span>
+                    <span class="field-value">{{fecha}}</span>
+                </div>
+                <div class="info-field">
+                    <span class="field-label">COD. CLIENTE</span>
+                    <span class="field-value">{{codigo_cliente}}</span>
+=======
+            <div class="logo-container">
+                <img src="https://i.postimg.cc/xdBY4Q5W/Logo-Grupo-SIFE-06.png" alt="Banco Nacional de Crédito"
+                    class="logo">
+            </div>
+            <div class="header-title">
+                <h1>BASE ÚNICA DE CLIENTES</h1>
+                <p>(PERSONA NATURAL)</p>
+            </div>
+            <div class="header-right">
+                <div class="header-field">
+                    <div style="font-size: 10px; margin-bottom: 5px;">COD. CLIENTE</div>
+                    <span class="field-value">{{cliente_codigo}}</span>
+                    <div style="display: flex; justify-content: end; margin-top: 10px;">
+                        <div class="header-field" style="width: 120px;">
+                            <span style="font-size: 12px;">FECHA:</span>
+                            <span class="field-value">{{cliente_fecha}}</span>
+                        </div>
+                    </div>
+>>>>>>> origin/plantillas-html
+                </div>
+            </div>
+
+<<<<<<< HEAD
+            <!-- Información Adicional -->
+            <div class="additional-info">
+                <div class="info-section wide">
+                    <span class="field-label">RAZÓN SOCIAL</span>
+                    <span class="field-value">{{primer_nombre}}</span>
+                </div>
+                <div class="info-section wide">
+                    <span class="field-label">DIRECCIÓN</span>
+                    <span class="field-value">{{direccion_principal_hab}}</span>
+                </div>
+=======
+        <!-- Códigos de ejecutivo y oficina -->
+        <div class="form-row">
+            <div class="form-field medium">
+                <label>COD. DEL EJECUTIVO</label>
+                <span class="field-value">{{cliente_ejecutivo}}-{{cliente_nombre_ejecutivo}}</span>
+            </div>
+            <div class="form-field medium">
+                <label>COD. OFICINA</label>
+                <span class="field-value">{{cliente_oficina}}-{{cliente_nombre_oficina}}</span>
+            </div>
+        </div>
+        <!-- Datos Personales -->
+        <div class="section-title">DATOS PERSONALES</div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Primer Apellido</label>
+                <span class="field-value">{{cliente_primer_apellido}}</span>
+            </div>
+            <div class="form-field">
+                <label>Segundo Apellido</label>
+                <span class="field-value">{{cliente_segundo_apellido}}</span>
+            </div>
+            <div class="form-field">
+                <label>Primer Nombre</label>
+                <span class="field-value">{{cliente_primer_nombre}}</span>
+            </div>
+            <div class="form-field">
+                <label>Segundo Nombre</label>
+                <span class="field-value">{{cliente_segundo_nombre}}</span>
+            </div>
+            <div class="form-field small">
+                <label>F. Nacimiento</label>
+                <span class="field-value">{{cliente_fecha_de_nacimiento}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Número de Cédula/Pasaporte</label>
+                <span class="field-value">{{cliente_letra_nacionalidad}}-{{cliente_numero_identificacion}}</span>
+            </div>
+            <div class="form-field small">
+                <label>Estado Civil</label>
+                <span class="field-value">{{cliente_estado_civil}}</span>
+            </div>
+            <div class="form-field small">
+                <label>Sexo</label>
+                <span class="field-value">{{cliente_sexo_titular}}</span>
+            </div>
+            <div class="form-field">
+                <label>País de Nacimiento</label>
+                <span class="field-value">{{cliente_pais}}</span>
+            </div>
+            <div class="form-field">
+                <label>Nacionalidad</label>
+                <span class="field-value">{{cliente_nacionalidad}}</span>
+            </div>
+            <div class="form-field small">
+                <label>Años en el País</label>
+                <span class="field-value">{{cliente_ano_en_pais}}</span>
+            </div>
+            <div class="form-field">
+                <label>Profesión u Oficio</label>
+                <span class="field-value">{{cliente_profesion}}</span>
+            </div>
+        </div>
+
+        <!-- Datos del Cónyuge -->
+        <div class="section-title">DATOS DEL CÓNYUGE</div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Primer Apellido</label>
+                <span class="field-value">{{conyuge_primer_apellido}}</span>
+            </div>
+            <div class="form-field">
+                <label>Segundo Apellido</label>
+                <span class="field-value">{{conyuge_segundo_apellido}}</span>
+            </div>
+            <div class="form-field">
+                <label>Primer Nombre</label>
+                <span class="field-value">{{conyuge_primer_nombre}}</span>
+            </div>
+            <div class="form-field">
+                <label>Segundo Nombre</label>
+                <span class="field-value">{{conyuge_segundo_nombre}}</span>
+            </div>
+            <div class="form-field small">
+                <label>F. Nacimiento</label>
+                <span class="field-value">{{conyuge_fecha_nacimiento}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Número de Cédula/Pasaporte</label>
+                <span class="field-value">{{conyuge_nacionalidad}}-{{conyuge_cedula}}</span>
+            </div>
+            <div class="form-field small">
+                <label>Estado Civil</label>
+                <span class="field-value">{{conyuge_estado_civil}}</span>
+            </div>
+            <div class="form-field small">
+                <label>Sexo</label>
+                <span class="field-value">{{conyuge_sexo}}</span>
+            </div>
+            <div class="form-field">
+                <label>País de Nacimiento</label>
+                <span class="field-value">{{conyuge_pais_nacimiento}}</span>
+            </div>
+            <div class="form-field">
+                <label>Nacionalidad</label>
+                <span class="field-value">{{conyuge_nacionalidad_pais}}</span>
+            </div>
+            <div class="form-field small">
+                <label>Años en el País</label>
+                <span class="field-value">{{conyuge_anos_en_pais}}</span>
+            </div>
+            <div class="form-field">
+                <label>Profesión u Oficio</label>
+                <span class="field-value">{{conyuge_profesion}}</span>
+            </div>
+        </div>
+
+        <!-- Dirección de Domicilio -->
+        <div class="section-title">DIRECCIÓN DE DOMICILIO (DIRECCIÓN 1)</div>
+        <div class="form-row">
+            <div class="form-field large">
+                <label>Nombre del Edificio, Apartamento o Casa</label>
+                <span class="field-value">{{domicilio_edificio}}</span>
+            </div>
+            <div class="form-field">
+                <label>Sector/Avenida/Calle</label>
+                <span class="field-value">{{domicilio_sector}}</span>
+            </div>
+            <div class="form-field">
+                <label>Urbanización/Barrio</label>
+                <span class="field-value">{{domicilio_urbanizacion}}</span>
+            </div>
+            <div class="form-field">
+                <label>Ciudad</label>
+                <span class="field-value">{{domicilio_ciudad}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Parroquia</label>
+                <span class="field-value">{{domicilio_parroquia}}</span>
+            </div>
+            <div class="form-field">
+                <label>Municipio</label>
+                <span class="field-value">{{domicilio_municipio}}</span>
+            </div>
+            <div class="form-field">
+                <label>Estado</label>
+                <span class="field-value">{{domicilio_estado}}</span>
+            </div>
+            <div class="form-field">
+                <label>Apartado Postal</label>
+                <span class="field-value">{{domicilio_apartado_postal}}-{{domicilio_nombre_apartado_postal}}</span>
+            </div>
+        </div>
+
+        <!-- Empleo Actual -->
+        <div class="section-title">EMPLEO ACTUAL U OCUPACIÓN</div>
+        <div class="form-row">
+            <div class="form-field large">
+                <label>Nombre de la Empresa u Ocupación Actual</label>
+                <span class="field-value">{{empleo_actual_nombre}}</span>
+            </div>
+            <div class="form-field">
+                <label>Rama / Actividad</label>
+                <span class="field-value">{{empleo_actual_ramo}}</span>
+            </div>
+            <div class="form-field">
+                <label>Cargo</label>
+                <span class="field-value">{{empleo_actual_cargo}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field small">
+                <label>Antigüedad</label>
+                <span class="field-value">{{empleo_actual_antiguedad}}</span>
+            </div>
+            <div class="form-field">
+                <label>Ingreso Mensual</label>
+                <span class="field-value">{{empleo_actual_ingreso}}</span>
+            </div>
+            <div class="form-field">
+                <label>Otros Ingresos Mensuales</label>
+                <span class="field-value">{{empleo_actual_otros_ingresos}}</span>
+            </div>
+            <div class="form-field">
+                <label>Teléfono Master de la Empresa</label>
+                <span class="field-value">{{empleo_actual_area_telefono}}-{{empleo_actual_telefono}}</span>
+            </div>
+            <div class="form-field">
+                <label>E-Mail</label>
+                <span class="field-value">{{empleo_actual_mail}}</span>
+            </div>
+            <div class="form-field">
+                <label>Fax</label>
+                <span class="field-value">{{empleo_actual_area_de_fax}}-{{empleo_actual_fax}}</span>
+            </div>
+        </div>
+
+        <!-- Datos para Contacto -->
+        <div class="section-title">DATOS PARA CONTACTARLO VÍA TELEFÓNICA Y OTROS MEDIOS</div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Teléfono de Habitación</label>
+                <span class="field-value">{{contacto_area_master}}-{{contacto_master}}</span>
+            </div>
+            <div class="form-field">
+                <label>Teléfono Celular</label>
+                <span class="field-value">{{contacto_area_celular}}-{{contacto_celular}}</span>
+            </div>
+            <div class="form-field">
+                <label>Otros teléfonos donde localizarlo</label>
+                <span class="field-value">{{contacto_area_otros_telefonos}}-{{contacto_otros_telefonos}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Fax de Habitación</label>
+                <span class="field-value">{{area_de_fax}}-{{fax}}</span>
+            </div>
+            <div class="form-field">
+                <label>E-Mail Principal</label>
+                <span class="field-value">{{mail}}</span>
+            </div>
+            <div class="form-field">
+                <label>E-Mail Secundario</label>
+                <span class="field-value">{{mail_secundario}}</span>
+            </div>
+        </div>
+
+        <!-- Referencias -->
+        <div class="section-title">REFERENCIAS</div>
+        <div class="form-row">
+            <div class="form-field"
+                style="font-size: 10px; flex: 0.8; background-color: #f0f0f0; font-weight: bold; display: flex; align-items: center; justify-content: center;">
+                TIPO DE REFERENCIA
+            </div>
+            <div class="form-field" style="align-items: center;">
+                <label>Institución</label>
+            </div>
+            <div class="form-field small" style="align-items: center;">
+                <label>Años</label>
+            </div>
+            <div class="form-field large" style="align-items: center;">
+                <label>Agencia/Sucursal/Relación</label>
+            </div>
+            <div class="form-field" style="align-items: center;">
+                <label>Nro. Cuenta/Tarjeta/Teléfonos</label>
+            </div>
+        </div>
+
+        <!-- BANCARIAS -->
+        <div class="form-row">
+            <div class="form-field"
+                style=" font-size: 10px; flex: 0.8; background-color: #f0f0f0;  display: flex; align-items: center; justify-content: center;">
+                BANCARIAS
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{bancaria_referencia_1}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{bancaria_antiguedad_1}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{bancaria_agencia_1}}</span>
+            </div>
+            <div class="form-field">
+                 <span class="field-value">{{bancaria_numero_1}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field" style="flex: 0.8; background-color: #f0f0f0;"></div>
+            <div class="form-field">
+                <span class="field-value">{{bancaria_referencia_2}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{bancaria_antiguedad_2}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{bancaria_agencia_2}}</span>
+            </div>
+            <div class="form-field">
+                 <span class="field-value">{{bancaria_numero_2}}</span>
+            </div>
+        </div>
+
+        <!-- TARJETAS DE CRÉDITO -->
+        <div class="form-row">
+            <div class="form-field"
+                style=" font-size: 10px;flex: 0.8; background-color: #f0f0f0;  display: flex; align-items: center; justify-content: center;">
+                TARJETAS DE CRÉDITO
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{tarjeta_credito_referencia_1}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{tarjeta_credito_antiguedad_1}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{tarjeta_credito_agencia_1}}</span>
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{tarjeta_credito_numero_1}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field" style="flex: 0.8; background-color: #f0f0f0;"></div>
+            <div class="form-field">
+                <span class="field-value">{{tarjeta_credito_referencia_2}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{tarjeta_credito_antiguedad_2}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{tarjeta_credito_agencia_2}}</span>
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{tarjeta_credito_numero_2}}</span>
+            </div>
+        </div>
+
+        <!-- COMERCIALES -->
+        <div class="form-row">
+            <div class="form-field"
+                style=" font-size: 10px;flex: 0.8; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center;">
+                COMERCIALES
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{comercial_referencia_1}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{comercial_antiguedad_1}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{comercial_agencia_1}}</span>
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{comercial_numero_1}}</span>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field" style="flex: 0.8; background-color: #f0f0f0;"></div>
+            <div class="form-field">
+                <span class="field-value">{{comercial_referencia_2}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{comercial_antiguedad_2}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{comercial_agencia_2}}</span>
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{comercial_numero_2}}</span>
+            </div>
+        </div>
+
+        <!-- TIPOS DE REFERENCIA -->
+        <div class="form-row">
+            <div class="form-field"
+                style="font-size: 10px; flex: 0.8; background-color: #f0f0f0; font-weight: bold; display: flex; align-items: center; justify-content: center;">
+                TIPOS DE REFERENCIA
+            </div>
+            <div class="form-field" style="align-items: center;">
+                <label>Nombres y Apellidos</label>
+            </div>
+            <div class="form-field small" style="align-items: center;">
+                <label>Años</label>
+            </div>
+            <div class="form-field large" style="align-items: center;">
+                <label>Relación</label>
+            </div>
+            <div class="form-field" style="align-items: center;">
+                <label>Número de Teléfono</label>
+            </div>
+        </div>
+
+        <!-- PERSONALES -->
+        <div class="form-row">
+            <div class="form-field"
+                style="flex: 0.8; background-color: #f0f0f0; font-weight: bold; display: flex; align-items: center; justify-content: center;">
+                PERSONALES
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{personal_referencia_1}}</span>
+            </div>
+            <div class="form-field small">
+                <span class="field-value">{{personal_antiguedad_1}}</span>
+            </div>
+            <div class="form-field large">
+                <span class="field-value">{{personal_agencia_1}}</span>
+            </div>
+            <div class="form-field">
+                <span class="field-value">{{personal_numero_1}}</span>
+            </div>
+            </div>
+        </div>
+
+        <!-- PERSONAS CONOCIDAS EN GRUPOSIFE -->
+        <div class="form-row">
+            <div class="form-field"
+                style="flex: 0.8; background-color: #f0f0f0; font-weight: bold; display: flex; align-items: center; justify-content: center;">
+                PERSONAS CONOCIDAS EN EL BNC
+            </div>
+            <div class="form-field"
+                style="flex: 1.5; background-color: #f0f0f0; font-weight: bold; display: flex; align-items: center; justify-content: center;">
+                PERSONA U ORGANIZACIÓN QUE RECOMIENDA AL SOLICITANTE
+            </div>
+        </div>
+        <div class="form-field" style="flex: 2;">
+
+        </div>
+
+        <!-- Declaración Jurada -->
+        <div class="declaration-section">
+            <h3 style="text-align: center; margin-bottom: 10px;">DECLARACIÓN JURADA</h3>
+            <p>Declaro que todos los datos y documentos consignados son verídicos, exactos y verificables, asimismo, me
+                comprometo que en el evento de cualquier cambio, le será comunicado oportunamente al GRUPO SIFE, C.A., y
+                autorizo a dicha institución Bancaria a verificar los datos y documentos aportados.</p>
+            <p>Por último declaro conocer que el GRUPO SIFE, C.A., a informar a los Organismos reguladores del Sistema
+                Financiero así mismo el BANCO podrá dar información a las compañías especializadas en referencias
+                Comerciales y bancarias a las cuales el GRUPO SIFE, C.A. esté suscrito.</p>
+
+            <div style="margin-top: 20px; text-align: center;">
+                <p style="margin-bottom: 10px;">Huella Dactilar del declarante, correspondiente al dedo _________ de la
+                    mano _________ y justificación: _________</p>
+                <p style="margin-bottom: 10px;">Elaborado Por: _________________ Verificado Por (Nombre y Firma):
+                    _________________ Gerente de Agencia (Nombre y Firma): _________________</p>
+            </div>
+        </div>
+
+        <!-- Firmas -->
+        <div class="signature-section">
+            <div class="signature-field">
+                <div class="signature-line">FIRMA DEL CLIENTE</div>
+            </div>
+            <div class="signature-field">
+                <div class="signature-line">FECHA</div>
+            </div>
+            <div class="signature-field" style="flex: 2;">
+                <div class="signature-line">Comentarios al Dorso</div>
+>>>>>>> origin/plantillas-html
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html;" />
+    <link rel="icon" href="data:;base64,iVBORwOKGO=" />
+    <title>SIFE coreBanking</title>
+</head>
+<body>
+ <!--   <div class="auncio">
+        <h1 class="spot">¡¡AMBIENTE DESARROLLO!!</h1>
+    </div>
+    -->
+<div id="spin-loader" class="loader loader-double"></div>
+<div id="xtabxx" class="vh" style="position:absolute; z-index: 110;"></div>
+<div id="xcalxx" class="vh" style="width:182px; height:180px; position:absolute; z-index: 110; border:solid 2px;"></div>
+<div id="manu" style="z-index: 100;">
+    <div id="manu1" style="position: absolute; z-index: 100;">  </div>
+    <div id="manu2" style="position: absolute; z-index: 100;">  </div>
+    <div id="manu3" style="position: absolute; z-index: 100;">  </div>
+    <div id="manu4" style="position: absolute; z-index: 100;">  </div>
+    <div id="manu5" style="position: absolute; z-index: 100;">  </div>
+</div>
+<div id='graficos' style="z-index:10;"></div>
+<div id="modalDialog" class="modalDialog">
+    <div id="show-video">
+        <span title="Close" class="close" onclick="modalClose()">X</span>
+    </div>
+</div>
+<div id="cuerpo">
+    <div class="dropdown">
+        <button class="dropbtn">idiomas</button>
+            <select name="Idiomas" id="Idiomas" class="dropdown-content">
+                <option value="==">=</option>
+                <option value="EN">English</option>
+                <option value="ES">Español</option>
+                <!-- <option value="NL">Nederlands</option> -->
+            </select>
+      </div>
+    <div id="CuerpoLogin">
+        <div Class="login">
+            <h2 class="login-header">Sife Web</h2>
+            <div class="login-container">
+                <input type="text" id="Usu" placeholder="Usuario" autofocus>
+                <br />     <br />    <br />
+                <input type="password" id="Pas" placeholder="Contraseña">
+                <br />     <br />    <br />
+                <input type="submit" id="btnLogin" onclick="usuarioPassword()">
+            </div>
+            <div><img src="aviso.jpg" class="aviso1"></div>
+        </div>
+    </div>
+</div>
+<span id="pov" onmouseout="fpo()" style="z-index:1000;"></span>
+<script src="socket.io/socket.io.js"></script>
+</body>
+</html>
