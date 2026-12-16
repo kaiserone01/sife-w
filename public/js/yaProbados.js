@@ -52,6 +52,16 @@ function llenarMenu(jsonMenu) {
     let respue = jsonMenu.menu;
     construyeYMuestramanu(respue.substr(7));
     cuerpoEle.innerHTML = '';
+
+    if (respue.substr(5, 2) === 'UC') {
+        errorStandard2({
+            err: {
+                statusText: 'Contraseña vencida',
+                message: 'Por favor haga clic en Seguridad para cambiarla, luego presione Salir e inicie sesión nuevamente con su nueva contraseña.'
+            }
+        });
+    }
+
     recibirRT()
     // rutinas que deben ejecutarse solo una vez, por cada sesion, para evitar que se
     // generen muchisimos eventos iguales, esto he leido (LG) que no ocurre en algunos
@@ -265,6 +275,7 @@ async function llenaCuerpo() {
     inicializaTablas();
     inicializaFechas();
     agregaTabIndex();
+    agregaOjoPasswords();
     revisaSiGraficos();
     revisaMenerrYBotonDeVideo();
     hayPantalla = true;
@@ -420,6 +431,45 @@ function llenaArregloCamposConTabla() {
         xx = inz;
         xx += 2;
     }
+}
+
+function agregaOjoPasswords() {
+    var cuerpo = document.getElementById('cuerpo');
+    if (!cuerpo) return;
+    var pwdInputs = cuerpo.querySelectorAll('input[type="password"]');
+    pwdInputs.forEach(function (inp) {
+        if (inp.readOnly || inp.disabled || inp.dataset.hasEye === '1') return;
+        inp.dataset.hasEye = '1';
+
+        var topNum = parseInt(inp.style.top || inp.offsetTop || 0, 10);
+        var leftNum = parseInt(inp.style.left || inp.offsetLeft || 0, 10);
+        var widthNum = parseInt(inp.style.width || inp.offsetWidth || 100, 10);
+        var heightNum = parseInt(inp.style.height || inp.offsetHeight || 20, 10);
+
+        var eye = document.createElement('i');
+        eye.className = 'fas fa-eye';
+        eye.title = 'Pasa el cursor aquí para ver la contraseña';
+        eye.style.position = 'absolute';
+        eye.style.top = (topNum + Math.max(0, Math.floor((heightNum - 14) / 2))) + 'px';
+        eye.style.left = (leftNum + widthNum + 8) + 'px';
+        eye.style.cursor = 'pointer';
+        eye.style.color = '#555';
+        eye.style.fontSize = '14px';
+        eye.style.zIndex = '50';
+
+        eye.onmouseenter = function () {
+            inp.type = 'text';
+            eye.classList.remove('fa-eye');
+            eye.classList.add('fa-eye-slash');
+        };
+        eye.onmouseleave = function () {
+            inp.type = 'password';
+            eye.classList.remove('fa-eye-slash');
+            eye.classList.add('fa-eye');
+        };
+
+        inp.parentNode.appendChild(eye);
+    });
 }
 function enviaRespuestaYRecibeLargo(programa) {
     construyeStringDeRespuesta();

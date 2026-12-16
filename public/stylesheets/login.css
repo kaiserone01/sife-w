@@ -37,20 +37,51 @@
     text-align: center;
   }
   
-  /* Logo y título */
-  .login-logo .logo {
-    width: 95px;
-    bottom: 72%;
-    left: 40%;
-    border-radius: 50%;
-    margin-bottom: 10px;
-  }
+    /* Logo y título */
+    .login-logo {
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      padding-top: 4px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #d8e2ef;
+    }
   
-  .login-logo h1 {
-    font-size: 24px;
-    color: #1f478a;
-    margin: 0;
-  }
+    .login-logo .logo {
+      position: relative !important;
+      display: block;
+      width: 85px;
+      height: auto;
+      margin: 0 auto 10px auto;
+    }
+    
+    .login-logo h1 {
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      color: #14346b;
+      margin: 0;
+    }
+  
+    .login-logo .login-divider {
+      width: 44px;
+      height: 2px;
+      background-color: #1f478a;
+      margin: 8px auto 10px auto;
+      border-radius: 2px;
+    }
+  
+    .login-logo .login-subtitle {
+      position: relative !important;
+      display: inline-block;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #1f478a;
+      background-color: #e6eef8;
+      border: 1px solid #c5d6ee !important;
+      padding: 4px 14px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
   
   /* Formulario */
   .login-form {

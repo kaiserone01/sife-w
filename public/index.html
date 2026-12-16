@@ -50,19 +50,16 @@
                 <div class="login-page">
                     <div class="login-box">
                         <div class="login-logo">
-                            <br>
-                            <br>
                             <img src="logosifenobg.png" alt="Logo Banco" class="logo">
-                            <br>
-                            <br>
-                            <h1>SIFE WEB</h1>
-                            <h1>Curazao</h1>
+                            <h1>SIFEWEB</h1>
+                            <div class="login-divider"></div>
+                            <span class="login-subtitle">BNC - SUCURSAL CURAZAO</span>
                         </div>
                         <div class="login-form">
-                          
+
 
                             <div class="input-group">
-                               
+
                                 <input type="text" id="Usu" placeholder="Ingresa tu usuario" required autofocus>
                                 <br>
                             </div>
@@ -70,7 +67,16 @@
                             <div class="input-group">
                                 
                                 <br>
-                                <input type="password" id="Pas" placeholder="Ingresa tu contraseña" required>
+                                <div style="position: relative; width: 100%;">
+                                    <input type="password" id="Pas" placeholder="Ingresa tu contraseña" required
+                                           style="position: relative; width: 100%; padding-right: 38px; box-sizing: border-box;">
+                                           <div onmouseenter="document.getElementById('Pas').type='text'; document.getElementById('togglePas').className='fas fa-eye-slash';"
+                                           onmouseleave="document.getElementById('Pas').type='password'; document.getElementById('togglePas').className='fas fa-eye';"
+                                           title="Pasa el cursor aquí para ver la contraseña"
+                                           style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer; z-index: 100; display: flex; align-items: center; padding: 4px;">
+                                          <i id="togglePas" class="fas fa-eye" style="color: #555;"></i>
+                                      </div>
+                                </div>
                             </div>
                             <br>
                             <br>

@@ -9,12 +9,18 @@ var aLet = ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "1
 var divisor = 2
 var manuWid = 0;
 
-// al recibir el string con el manu lo construye y solo muestra al inicio el nivel 1
-// se recibe  Nivel, Descripcion, Programa,
+
 function construyeYMuestramanu(rec) {
     // el ultimo elemento recibido es el juego de colores de los niveles, y
     // de las letras, separados por |, se descarta y se guarda aparte 
     povEle.style.visibility = "hidden";
+
+    // Detectar marca 'UC' al inicio (clave vencida) antes de partir el menú
+    var claveVencida = (rec.trim().substr(0, 2) === 'UC');
+    if (claveVencida) {
+        rec = rec.replace('UC', '**');
+    }
+
     aMen = rec.substr(0, (rec.length - 1)).split('°');
     aLength = aMen.length - 3;
     // colores de fondo que se escogieron para los niveles de este menu y sus letras
@@ -34,15 +40,46 @@ function construyeYMuestramanu(rec) {
         if (niv < 1 || niv > 5) { niv = 1; }
         if (niv == 1) { construyeSpanNiv1(ii); }
     }
+     // agrega un elemento para completar el ancho restante de la barra del menu
+    htmlmanu1 += "<div class='manu-filler' style='background-color:#" + kolos[0] + "; color:#" + kollet[0] + ";'></div>";
+    manu1Ele.innerHTML = htmlmanu1;
+    manuEle.onmouseleave = function () {
+        borraMenores('1');
+    };
+    manu1Ele.onscroll = function () {
+        borraMenores('1');
+    };
     // agrega un span para completar el ancho de la pantalla
-    manuWid += 1300;
+   /*  manuWid += 1300;
     if (manuWid > 0) {
         htmlmanu1 += "<span ";
         htmlmanu1 += "style='background-color:#" + kolos[0] + "; color:#" + kollet[0] + ";";
         htmlmanu1 += "width:" + manuWid - 300 + "px;";
         htmlmanu1 += "'></span>";
-    }
+    } */
     manu1Ele.innerHTML = htmlmanu1;
+
+     // Aviso cuando carga MENU000 (solo Seguridad y Salir por clave vencida)
+     if (claveVencida) {
+        var modalExistente = document.getElementById("modal-error-2");
+        if (modalExistente) modalExistente.remove();
+    
+        document.body.insertAdjacentHTML('beforeend',
+            '<div id="modal-error-2" class="modal-error-backdrop">' +
+                '<div style="background-color:rgb(252, 240, 240); border: 1px solid #ebccd3; ' +
+                            'padding: 20px; border-radius: 5px; color: #721c24; ' +
+                            'margin: auto; width: 90%; max-width: 500px; text-align: center;">' +
+                    '<h2 style="color:black; font-family:verdana;">Contraseña vencida</h2>' +
+                    '<p style="color:black; font-family:verdana; font-size:15px;">' +
+                        'Por favor haga clic en <b>Seguridad</b> para cambiarla, ' +
+                        'luego presione <b>Salir</b> e inicie sesión nuevamente con su nueva contraseña.' +
+                    '</p>' +
+                    '<button style="border: 1px solid #000; border-radius: 5px; padding: 10px 20px; cursor: pointer;" ' +
+                            'onclick="cerrarModalError2(event)">Entendido</button>' +
+                '</div>' +
+            '</div>'
+        );
+    }
 }
 // se llama cuando se entra en un nivel 1, con menu mostrable o se da click a un elemento de un nivel > 1 
 function mc(idxP, niva) {
@@ -84,30 +121,31 @@ function mc(idxP, niva) {
         var n3 = parseInt(bas.substr(2 * divisor, divisor));
         var n4 = parseInt(bas.substr(3 * divisor, divisor));
         // arreglo aLet trabaja con dos carateres 
-        let lbasNivel = lbas / divisor
+        let lbasNivel = lbas / divisor;
+        var scrollOffset = manu1Ele.scrollLeft || 0;
         if (lbasNivel == 1) {
             manu2Ele.innerHTML = htmlmanu;
             manu2Ele.style.visibility = 'visible';
             manu2Ele.style.top = hh.toString() + 'px';
-            manu2Ele.style.left = ((n1 - 1) * ww).toString() + 'px';
+            manu2Ele.style.left = (((n1 - 1) * ww) - scrollOffset).toString() + 'px';
         }
         if (lbasNivel == 2) {
             manu3Ele.innerHTML = htmlmanu;
             manu3Ele.style.visibility = 'visible';
             manu3Ele.style.top = (n2 * hh).toString() + 'px';
-            manu3Ele.style.left = (n1 * ww).toString() + 'px';
+            manu3Ele.style.left = ((n1 * ww) - scrollOffset).toString() + 'px';
         }
         if (lbasNivel == 3) {
             manu4Ele.innerHTML = htmlmanu;
             manu4Ele.style.visibility = 'visible';
             manu4Ele.style.top = ((n2 + n3 - 1) * hh).toString() + 'px';
-            manu4Ele.style.left = ((n1 + 1) * ww).toString() + 'px';
+            manu4Ele.style.left = (((n1 + 1) * ww) - scrollOffset).toString() + 'px';
         }
         if (lbasNivel == 4) {
             manu5Ele.innerHTML = htmlmanu;
             manu5Ele.style.visibility = 'visible';
             manu5Ele.style.top = ((n2 + n3 + n4 - 2) * hh).toString() + 'px';
-            manu5Ele.style.left = ((n1 + 2) * ww).toString() + 'px';
+            manu5Ele.style.left = (((n1 + 2) * ww) - scrollOffset).toString() + 'px';
         }
     }
 }

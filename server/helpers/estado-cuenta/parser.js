@@ -41,7 +41,7 @@ function limpiarLinea(linea) {
 }
 
 function parseRafaga(texto) {
-  const res = { reporte: '', encabezado: null, columnas: [], filas: [], totales: null, errores: [] };
+  const res = { reporte: '', encabezado: null, encabezados: [], columnas: [], filas: [], totales: null, errores: [] };
   // Se separa por registros ({"tipo":...) sin depender del salto de línea, se desescapan las comillas
   // (\"" -> ") y se descarta lo que venga después del último } (relleno y número de línea del AS400)
   String(texto).replace(/\u0000/g, '').replace(/\\""/g, '"').split(/(?=\{\s*"tipo"\s*:)/).forEach((raw, i) => {
@@ -53,7 +53,12 @@ function parseRafaga(texto) {
     try { o = JSON.parse(l); } catch (e) { res.errores.push({ linea: i + 1, error: e.message }); return; }
     switch (o.tipo) {
       case 'H': res.reporte = o || ''; break;
-      case 'E': res.encabezado = o; break;
+      /* case 'E': res.encabezado = o; break; */
+      /* case 'E': res.encabezado = Object.assign(res.encabezado || {}, o); break; */
+      case 'E':
+        res.encabezado = Object.assign(res.encabezado || {}, o);
+        res.encabezados.push(o);
+        break;
       case 'C': res.columnas = Array.isArray(o.data) ? o.data : []; break;
       case 'D':
         if (Array.isArray(o.data)) res.filas.push(o.data);
@@ -82,55 +87,63 @@ function construir(res) {
     return v.length > 0 && v.every(esMonto);
   });
   const edo = {
-    reporte: res.reporte, encabezado: res.encabezado || {}, columnas, filas, numericas,
+    reporte: res.reporte, encabezado: res.encabezado || {}, encabezados: res.encabezados, columnas, filas, numericas,
     totales: res.totales || {}, fechas: null, iFecha: -1, perfil: null, advertencias, errores: res.errores,
   };
-  detectarFechas(edo);
-  detectarEstadoCuenta(edo);
+  detectarReporte(edo);
   return edo;
 }
 
-// Si hay una columna "Dia" o "Fecha" se arma la fecha completa. Acepta dd/mm/aaaa tal cual, o solo el día:
-// en ese caso NO se inventa mes/año: se deja el dato como viene (no hay filtro por mes). Antes se deducía a partir de una
-// referencia ddmmaaaa (ej. 12012026) que aparezca en el archivo.
-function detectarFechas(edo) {
-  const iF = edo.columnas.findIndex((c) => /^(dia|fecha)$/.test(norm(c)));
-  if (iF < 0) return;
-  edo.iFecha = iF;
-  const fechas = edo.filas.map((f) => {
-    const v = f[iF];
-    const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(v);
-    if (m) return { dia: +m[1], mes: +m[2], ano: +m[3] };
-    return null;
-  });
-  if (fechas.length && fechas.every(Boolean)) {
-    edo.fechas = fechas;
-    edo.columnas[iF] = 'Fecha';
-    edo.filas.forEach((f, i) => { const d = fechas[i]; f[iF] = `${pad2(d.dia)}/${pad2(d.mes)}/${d.ano}`; });
+// Clasifica el reporte según el código recibido en la línea H o E:
+//   - DCEDO -> Estado de cuenta (diseño y validaciones bancarias)
+//   - Cualquier otro -> Reporte genérico
+function detectarReporte(edo) {
+  const e = edo.encabezado, t = edo.totales;
+  const h = edo.reporte && typeof edo.reporte === 'object' ? edo.reporte : {};
+  const tipo = String((edo.reporte && edo.reporte.REPORTE) || '').trim().toUpperCase().slice(0, 5);
+
+  switch (tipo) {
+    case 'DCEDO':
+      procesarEstadoCuenta(edo, e, t);
+      break;
+    default:
+      procesarGenerico(edo);
+      break;
   }
 }
 
-// Si el reporte tiene columnas Débitos, Créditos y Saldo se comporta como estado de cuenta:
-// saldo anterior, totales y verificación contra la línea T. Cualquier otro reporte se imprime tal cual.
-function detectarEstadoCuenta(edo) {
+// Rutina especial 1: Estado de cuenta (DCEDO)
+function procesarEstadoCuenta(edo, e, t) {
   const idx = (re) => edo.columnas.findIndex((c) => re.test(norm(c)));
-  const deb = idx(/^debitos?$/), cre = idx(/^creditos?$/), sal = idx(/^saldo$/);
-  if (deb < 0 || cre < 0 || sal < 0) return;
-  const e = edo.encabezado, t = edo.totales;
+  // Busca por nombre en la línea C (acepta sinónimos por si renombran columnas)
+  const deb = idx(/^(debitos?|retiros?|cargos?)$/);
+  const cre = idx(/^(creditos?|abonos?)$/);
+  const sal = idx(/^(saldos?|monto\s*final)$/);
+
   edo.perfil = 'estado-cuenta';
   edo.idx = { deb, cre, sal, desc: idx(/^descripci/) };
-  [deb, cre, sal].forEach((i) => { edo.numericas[i] = true; });
-  edo.nums = edo.filas.map((f) => ({ deb: num(f[deb]), cre: num(f[cre]), sal: num(f[sal]) }));
+  [deb, cre, sal].filter((i) => i >= 0).forEach((i) => { edo.numericas[i] = true; });
+  edo.nums = edo.filas.map((f) => ({
+    deb: deb >= 0 ? num(f[deb]) : 0,
+    cre: cre >= 0 ? num(f[cre]) : 0,
+    sal: sal >= 0 ? num(f[sal]) : 0,
+  }));
+
   const s = (v) => String(v ?? '').trim();
   edo.cliente = {
     codigo: s(e.TOCLI), nombre: s(e.TONOM),
     direccion: [e.TODIR, e.TODI2, e.TODI3, e.TODI4, e.TODI5, e.TODI6].map(s).filter(Boolean).join(', '),
     agencia: s(e.TOAGN), cuenta: s(e.TOCTA), divisa: s(e.TODIV), fechaCorte: s(e.TOFEP),
-    mescorte: s(e.TOMES), anocorte: s(e.TOANO),
+    mesCorte: s(e.TOMES), anoCorte: s(e.TOANO),
   };
   edo.saldoAnterior = num(e.TOSAA);
   edo.totalesT = { creditos: num(t.TOCRE), debitos: num(t.TODEB), saldoFinal: num(t.TOSAF) };
   edo.tot = { ...edo.totalesT };
+}
+
+// Rutina estándar: cualquier otro reporte nuevo (Directorio, Listado, Balance, etc.)
+function procesarGenerico(edo) {
+  edo.perfil = 'generico';
 }
 
 // Verifica que las filas cuadren con la línea T (solo estados de cuenta). ok = null si no aplica.

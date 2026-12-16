@@ -5,7 +5,8 @@ const jwt = require('jsonwebtoken');
 const Usuario = require('../models/logUserLogin');
 const DIR_REPORTE = path.join(__dirname, '..', 'data', 'reporte');
 const { parseRafaga, validar, filtrar, resumen, ErrorReporte } = require('../helpers/estado-cuenta/parser');
-const { toCSV, toXLSX, toPDF } = require('../helpers/estado-cuenta/exportadores');
+const { toCSV, toXLSX, toPDF,toXLS } = require('../helpers/estado-cuenta/exportadores');
+
 
 const router = express.Router();
 
@@ -116,7 +117,10 @@ function sesionDelToken(req, res, next) {
       }
       if (formato === 'xlsx') {
         const x = await toXLSX(edo);
-        if (!x) { res.set({ 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': `attachment; filename="${nombre}.csv"` }); return res.end(toCSV(edo)); }
+        if (!x) {
+          res.set({ 'Content-Type': 'application/vnd.ms-excel; charset=utf-8', 'Content-Disposition': `attachment; filename="${nombre}.xls"` });
+          return res.end(toXLS(edo));
+        }
         res.set({ 'Content-Type': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'Content-Disposition': `attachment; filename="${nombre}.xlsx"` });
         return res.end(x);
       }

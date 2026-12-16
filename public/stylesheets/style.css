@@ -1,7 +1,16 @@
 body  {margin:auto;}
-#manu              {width:1350px;height:30px;font-size:10px;font-weight:bold;text-align:center;color:#605656;font-family:Verdana}
-#manu span:hover{opacity:1.1;color:#5c5d61 !important;}
-#manu1 span {border:1px groove;width:118px;height:28px;top:0px;border-radius:0px;left:0px;float:left;line-height:28px;}
+#manu              {width:100%;height:30px;font-size:10px;font-weight:bold;text-align:center;color:#605656;font-family:Verdana}
+#manu span {cursor:pointer;transition:transform 0.15s ease, filter 0.15s ease;}
+#manu span:hover {position:relative;z-index:2;transform:scale(1.05);filter:brightness(1.18);box-shadow:0 2px 6px rgba(0,0,0,0.35);}
+#manu1 {width:100%;display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:auto;}
+#manu1::-webkit-scrollbar {height:12px;}
+#manu1::-webkit-scrollbar-track {background:#e6e9ef;}
+#manu1::-webkit-scrollbar-thumb {background:#6c7a89;border-radius:6px;}
+#manu1::-webkit-scrollbar-thumb:hover {background:#4a5568;}
+#manu1 span {border:1px groove;width:118px;flex:0 0 118px;height:28px;border-radius:0px;line-height:28px;white-space:nowrap;}
+#manu1 span {border:1px groove;width:118px;flex:0 0 118px;height:28px;border-radius:0px;line-height:28px;white-space:nowrap;}
+#manu1 .manu-filler {flex:1 1 0%;min-width:0;height:28px;border-top:1px groove;border-bottom:1px groove;border-left:none;border-right:none;border-radius:0px;cursor:default;}
+#manu2 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
 #manu2 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
 #manu3 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
 #manu4 span {border:1px groove;width:118px;height:28px;display:block;border-radius:0px;}
@@ -16,7 +25,7 @@ input[type = button]   {border-radius:10%;padding:3px;text-align:center; font-st
 /* Clases que eran estilos en ATP */
 .BN { font-size:8px;font-family:Verdana;background-color:rgb(255,255,255);color:rgb(0,0,0);border:1px groove;}
 .B1 { font-size:8px;font-family:Verdana;background-color:rgb(231,231,231);color:rgb(0,0,0);}
-/*Clase de los tamaños de la letra*/
+/*Clase de los tamaï¿½os de la letra*/
 .T5 { font-size:5px;}
 .T6 { font-size:6px;}
 .T7 { font-size:7px;}
@@ -127,7 +136,7 @@ input[type = button]   {border-radius:10%;padding:3px;text-align:center; font-st
 .login-container {background:#ebebeb;padding:45px;border-bottom-left-radius:20px !important;border-bottom-right-radius:20px !important; margin-left:34%; margin-right:35%;margin-top:0%}
 .login input {box-sizing:border-box;display:block;width:25%;border-width:1px !important;border-style:solid !important;padding:10px;outline:0;font-family:Verdana, serif; font-size:0.95em;border-color:rgba(17, 184, 247, 0.30)  !important;}
 .login input[type=submit]  {background:#28d;border-color:transparent !important;color:#fff;cursor:pointer;font-family:sans-serif;}
-/* pequeño elemento emergente para aclarar algo o informar algo, temporalmente */
+/* pequeï¿½o elemento emergente para aclarar algo o informar algo, temporalmente */
 #pov {position:absolute; visibility:hidden;background-color:rgb(195, 37, 37);color:#e0cfcf;padding:8px 0;z-index:4;height:70px;width:100px;margin-left:-5px;border-radius:6px; border-width:1px 4px 4px 1px; border-style:solid; border-color:#fff #555 #555 #fff;text-align:center; font-family:Arial;font-size:xx-small;}
 /* TABLAS DE AYUDA para campos que deben ser validados contra RT */
 /* division para mostrar los elementos individuales de tabla */
