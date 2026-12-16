@@ -13,3 +13,5 @@ server.crt
 /server/data/reporte/*
 *.DS_Store
 *.zip
+*.bundle
+/demo
